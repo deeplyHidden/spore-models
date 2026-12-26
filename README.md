@@ -6,7 +6,7 @@ Spore downloads these once, the first time you use STEMS, checks each file again
 
 ## What's here
 
-The files are in the [models-v1 release](../../releases/tag/models-v1). They are Meta's **Hybrid Transformer Demucs v4** models, converted to ONNX for ONNX Runtime with the STFT and iSTFT left out (Spore does those itself, exactly as Demucs does). The weights are unchanged, stored in 16-bit floats as Meta's own files are; the model computes in 32-bit.
+The files are in the [v1](v1) folder. They are Meta's **Hybrid Transformer Demucs v4** models, converted to ONNX for ONNX Runtime with the STFT and iSTFT left out (Spore does those itself, exactly as Demucs does). The weights are unchanged, stored in 16-bit floats as Meta's own files are; the model computes in 32-bit.
 
 | File | Demucs model | Gives | Used for |
 |---|---|---|---|
