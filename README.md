@@ -32,6 +32,8 @@ b4c2b4796a7a520f55e3dd20110bc6ec8514a4ad5ca2f264b2632f63987158d0  ft_other.onnx 
 
 ## Licence
 
-The models are by Meta Platforms, Inc. and affiliates, from [facebookresearch/demucs](https://github.com/facebookresearch/demucs), released under the MIT licence: see [LICENSE-demucs.txt](LICENSE-demucs.txt). Converted for Spore; no training or changes to the weights.
+The models are by Meta Platforms, Inc. and affiliates, from [facebookresearch/demucs](https://github.com/facebookresearch/demucs). Converted for Spore; no training or changes to the weights.
+
+**Demucs's code** is under the MIT licence (see [LICENSE-demucs.txt](LICENSE-demucs.txt)), but **the trained models are not covered by it**. Their author has said the weights are provided only for scientific purposes ([demucs issue 327](https://github.com/facebookresearch/demucs/issues/327)): they were trained partly on MUSDB18-HQ, which is for research and education only, and the six-stem model on Meta's own data, likely under a non-commercial licence. So these files are for research and personal use, not for commercial use or sale.
 
 Rouard, Massa and Défossez, *Hybrid Transformers for Music Source Separation*, ICASSP 2023.
